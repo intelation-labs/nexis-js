@@ -2,7 +2,7 @@
 
 # Intelation Nexis for JavaScript
 
-Keep personal data (PII) out of your LLMs, logs and vendors. Find and remove names, emails, phone numbers, NHS and SSN numbers from text – regulation-aware (UK GDPR, GDPR, HIPAA, Privacy Act), powered by [Intelation Nexis](https://nexis.intelation.com).
+Keep personal data (PII) out of your LLMs, logs and vendors. Find and remove names, emails, phone numbers, NHS and SSN numbers from text – regulation-aware (UK GDPR, GDPR, HIPAA, Privacy Act), powered by [Intelation Nexis](https://nexis.intelation.com/signup?utm_source=npm&utm_medium=readme&utm_campaign=root).
 
 [![Nexis by Intelation MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/intelation-labs/nexis-js/badges/score.svg)](https://glama.ai/mcp/servers/intelation-labs/nexis-js)
 
@@ -14,7 +14,7 @@ Keep personal data (PII) out of your LLMs, logs and vendors. Find and remove nam
 | [`@intelation/nexis-mcp`](nexis-mcp) | Let Claude, Cursor or VS Code remove PII on request. | [![npm](https://img.shields.io/npm/v/@intelation/nexis-mcp)](https://www.npmjs.com/package/@intelation/nexis-mcp) |
 | [`@intelation/nexis-ai`](nexis-ai) | Strip PII from every prompt in a Vercel AI SDK app, in one line. | [![npm](https://img.shields.io/npm/v/@intelation/nexis-ai)](https://www.npmjs.com/package/@intelation/nexis-ai) |
 
-Get a free API key at https://nexis.intelation.com. Full guide: [intelation.com/integrations/javascript](https://www.intelation.com/integrations/javascript).
+Get a free API key at https://nexis.intelation.com/signup?utm_source=npm&utm_medium=readme&utm_campaign=root. Full guide: [intelation.com/integrations/javascript](https://www.intelation.com/integrations/javascript).
 
 ## Quick start
 

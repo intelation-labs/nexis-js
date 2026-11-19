@@ -2,13 +2,13 @@
 
 [![npm](https://img.shields.io/npm/v/@intelation/nexis-mcp)](https://www.npmjs.com/package/@intelation/nexis-mcp) [![tests](https://github.com/intelation-labs/nexis-js/actions/workflows/test.yml/badge.svg)](https://github.com/intelation-labs/nexis-js/actions/workflows/test.yml) [![types](https://img.shields.io/npm/types/@intelation/nexis-mcp)](https://www.npmjs.com/package/@intelation/nexis-mcp) [![provenance](https://img.shields.io/badge/npm-provenance-2ea44f)](https://docs.npmjs.com/generating-provenance-statements) [![license](https://img.shields.io/npm/l/@intelation/nexis-mcp)](https://github.com/intelation-labs/nexis-js/blob/main/nexis-mcp/LICENSE.md) [![Nexis by Intelation MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/intelation-labs/nexis-js/badges/score.svg)](https://glama.ai/mcp/servers/intelation-labs/nexis-js)
 
-MCP server that lets Claude, Cursor, VS Code and other AI assistants find and remove personal data (PII) from text. Regulation-aware (UK GDPR, GDPR, HIPAA, Privacy Act), powered by [Intelation Nexis](https://nexis.intelation.com).
+MCP server that lets Claude, Cursor, VS Code and other AI assistants find and remove personal data (PII) from text. Regulation-aware (UK GDPR, GDPR, HIPAA, Privacy Act), powered by [Intelation Nexis](https://nexis.intelation.com/signup?utm_source=npm&utm_medium=readme&utm_campaign=nexis-mcp).
 
 Full guide: [intelation.com/integrations/javascript](https://www.intelation.com/integrations/javascript).
 
 ## Setup
 
-Get a free API key at https://nexis.intelation.com, then add the server to your MCP client.
+Get a free API key at https://nexis.intelation.com/signup?utm_source=npm&utm_medium=readme&utm_campaign=nexis-mcp, then add the server to your MCP client.
 
 [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=nexis&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsIkBpbnRlbGF0aW9uL25leGlzLW1jcCJdLCJlbnYiOnsiTkVYSVNfQVBJX0tFWSI6InlvdXIta2V5In19) (then replace `your-key` with your API key)
 
