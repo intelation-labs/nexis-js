@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.4
+
+No code changes. Discoverability only.
+
+### All packages
+- Serverdex listing badge in the root README and the nexis-mcp README.
+
 ## 0.2.3
 
 No code changes. Discoverability only.
